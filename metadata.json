@@ -1,0 +1,6 @@
+{
+  "name": "Full-Range Fourier Series Audio Analyzer",
+  "description": "Real-time audio signal analyzer using Full-Range Fourier Series, FFT spectrum analysis, harmonic distortion detection, and signal reconstruction.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
